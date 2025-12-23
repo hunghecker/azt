@@ -1,0 +1,7 @@
+{
+  "name": "Azota Clone - Tạo đề thi AI",
+  "description": "Nền tảng tạo và chấm thi tự động giống Azota. Sử dụng Gemini để tạo bài kiểm tra từ file PDF hoặc văn bản.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
